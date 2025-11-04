@@ -1,8 +1,10 @@
 import 'package:blinkit_ui_flutter/constants/colors.dart';
+import 'package:blinkit_ui_flutter/screens/mainhomepage.dart';
 import 'package:blinkit_ui_flutter/widgets/textStyles.dart';
 import 'package:flutter/material.dart';
 
 class BlinkitLoginPage extends StatelessWidget {
+  static const String blinkitLoginPage = "blinkitLoginPage";
   BlinkitLoginPage({super.key});
 
   // Helper function defined at the class level for clean code
@@ -179,9 +181,10 @@ class BlinkitLoginPage extends StatelessWidget {
                               margin: EdgeInsets.symmetric(horizontal: 28.0),
                               child: ElevatedButton(
                                 onPressed: () {
-                                  Navigator.of(
+                                  Navigator.pushReplacementNamed(
                                     context,
-                                  ).pushReplacementNamed('/home');
+                                    BlinkitMainHomepage.blinkitMainHomePage,
+                                  );
                                 },
                                 style: ElevatedButton.styleFrom(
                                   backgroundColor: BlinkitColor.backgroundColor,

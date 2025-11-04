@@ -1,9 +1,12 @@
 import 'package:blinkit_ui_flutter/constants/colors.dart';
+import 'package:blinkit_ui_flutter/login.dart';
+import 'package:blinkit_ui_flutter/screens/mainhomepage.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart' show SchedulerBinding;
 import 'package:flutter_svg/svg.dart';
 
 class BlinkitSplash extends StatefulWidget {
+  static const String blinkitSplashPage = "blinkitSplashPage";
   const BlinkitSplash({super.key});
 
   @override
@@ -17,11 +20,12 @@ class _BlinkitSplashState extends State<BlinkitSplash> {
   @override
   void initState() {
     super.initState();
-     SchedulerBinding.instance.addPostFrameCallback((_) {
-      // Simulate app loading time
-      Future.delayed(const Duration(seconds: 2), () {
-        // Navigate to the login screen and replace the splash route
-        Navigator.of(context).pushReplacementNamed('/login');
+    SchedulerBinding.instance.addPostFrameCallback((_) {
+      Future.delayed(Duration(seconds: 2), () {
+        Navigator.pushReplacementNamed(
+          context,
+          BlinkitMainHomepage.blinkitMainHomePage,
+        );
       });
     });
   }

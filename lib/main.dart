@@ -1,5 +1,4 @@
-import 'package:blinkit_ui_flutter/login.dart';
-import 'package:blinkit_ui_flutter/screens/mainhomepage.dart';
+import 'package:blinkit_ui_flutter/routes.dart';
 import 'package:blinkit_ui_flutter/splashscreen.dart';
 import 'package:flutter/material.dart';
 
@@ -8,17 +7,11 @@ void main() {
 }
 
 class MyApp extends StatelessWidget {
-  MyApp({super.key});
-
-  final Map<String, WidgetBuilder> blinkitRoutes = <String, WidgetBuilder>{
-    '/login': (context) => BlinkitLoginPage(),
-    '/home':(context)=>BlinkitMainHomepage()
-  };
+  const MyApp({super.key});
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      routes: blinkitRoutes,
-
+      routes: AppRoutes().routes,
       title: 'Flutter Demo',
       home: BlinkitSplash(),
     );
