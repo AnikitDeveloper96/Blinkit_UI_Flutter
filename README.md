@@ -1,16 +1,34 @@
-# blinkit_ui_flutter
+# ⚡ blinkit_ui_flutter ⚡
 
-A new Flutter project.
+India's Last Minute App UI Clone built with Flutter.
 
-## Getting Started
+This project aims to recreate the clean, fast, and feature-rich user interface of the Blinkit application using the Flutter framework. It focuses on achieving high fidelity to the original design, demonstrating best practices in Flutter UI development, state management (where necessary), and widget optimization.
 
-This project is a starting point for a Flutter application.
+## ✨ Implemented Screens & Features
 
-A few resources to get you started if this is your first Flutter project:
+* **Splash Screen:** The initial screen featuring the characteristic yellow background and logo.
+* **Home/Category Screen:** Displays categorized items (Grocery, Snacks & Drinks, Household Essentials) using efficient `GridView` layouts.
+* **Print Store Screen:** A dedicated feature screen showcasing custom design elements like the secure document printing process.
+* **Reorder/Bestsellers Screen:** Features a horizontal list of top-selling products and a clear section encouraging reordering.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🛠️ Key Technologies & Concepts Used
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+* **Custom Widgets:** Encapsulating complex UI elements like product cards and category tiles for optimization and reusability.
+* **Theming & Constants:** Using dedicated `colors.dart` and `textStyles.dart` files for consistent branding.
+* **Performance Optimization:** Utilizing `ListView.builder` and custom sizing (`SizedBox`, `childAspectRatio`) to maintain a smooth frame rate across scrolling views.
+* **Layout Management:** Effective use of `Row`, `Column`, `Stack`, and `Padding` to achieve pixel-perfect alignment.
+## Live Demo  
+[InstantNews App on Play Store](https://youtu.be/_iwHjYUmHOY)
+
+
+# Android Screen
+<img height="480px" src="screenshots/1.png">
+<img height="480px" src="screenshots/2.png">
+<img height="480px" src="screenshots/3.png">
+<img height="480px" src="screenshots/4.jpeg">
+
+
+<img height="480px" src="screenshots/5.png">
+<img height="480px" src="screenshots/6.png">
+<img height="480px" src="screenshots/7.png">
+<img height="480px" src="screenshots/8.jpeg">
